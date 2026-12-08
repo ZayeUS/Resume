@@ -1,9 +1,9 @@
 export const resumePdfPath =
-  "/resume/Ujjwal%20Adhikari%20Resume%202026.pdf";
+  "/resume/Ujjwal%20Adhikari%20Resume%202026.pdf?v=2";
 
 export const profile = {
   name: "Ujjwal Adhikari",
-  role: "Director of Engineering",
+  role: "Lead Software Engineer",
   email: "ujj.code@gmail.com",
   phone: "(701) 639-3862",
   phoneHref: "tel:+17016393862",
@@ -16,7 +16,7 @@ export const profile = {
 
 export const experience = [
   {
-    title: "Director of Engineering",
+    title: "Lead Software Engineer",
     org: "Halcyon Trader Funding",
     location: "White Lake, MI",
     dates: "July 2025 – Nov 2026",
