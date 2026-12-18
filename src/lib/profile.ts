@@ -11,7 +11,7 @@ export const profile = {
   github: "https://github.com/ZayeUS",
   summary:
     "I rebuild production software and ship AI products, Next.js platforms, secure API bridges, and realtime connections.",
-  locations: "Fargo, ND · White Lake, MI · Harrisburg, PA",
+  locations: "Fargo, ND · Harrisburg, PA",
 } as const;
 
 export const experience = [
